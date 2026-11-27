@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .highlight-border{
+                border: 5px solid #ff6200;
+                border-radius: 8px;
+            }
+        </style>
+    </head>
+    <body>
+        <img id="my Image" src="girl.jpg" height="200" width="200" alt="Sample image">
+        <br>
+        <button id="borderBtn"> toggle border</button>
+        <script>
+            const btn=document.getElementById("borderBtn");
+            const img=document.getElementById("myimage");
+            btn.addEventListener("click",function(){
+                img.classList.toggle("highlight-border");
+            });
+        </script>
+    </body>
+</html>

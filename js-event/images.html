@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Image border example</h1>
+        <img id="photo" src="girl.jpg" height="200" width="200" alt="Sample image">
+        <br>
+        <br>
+        <button id="addBorderBtn">Add Border</button>
+        <script>
+            document.getElementById("addBorderBtn").addEventListener("click",function(){
+                const image=document.getElementById("photo");
+                image.style.border="4px solid plum";
+            });
+        </script>
+    </body>
+</html>

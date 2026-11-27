@@ -1,0 +1,9 @@
+console.log(Math.sqrt(16))
+console.log(Math.sqrt(2))
+console.log(Math.sqrt(0))
+console.log(Math.sqrt(-12.087))
+//trunc
+console.log(Math.trunc(16.556))
+console.log(Math.trunc(2.002))
+console.log(Math.trunc(-12.087))
+console.log(Math.trunc(0.456))

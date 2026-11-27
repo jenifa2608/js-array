@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        enter your first name:<input type="text" id="firstname"onkeyup="mykeyUpFunction()">
+        <p>My first name is:<span id="Test:></span></p>
+        <script>
+            function mykeyUpFunction()
+            {
+                var input=document.getElementById("firstname").value;
+            document.getElementById("Test").innerHTML=input;
+            }
+        </script>        
+    </body>
+</html>    
